@@ -1,0 +1,4 @@
+Syntax check report
+===================
+
+All extracted scripts passed Python syntax check. Note: runtime execution still requires QGIS/PyQGIS.
